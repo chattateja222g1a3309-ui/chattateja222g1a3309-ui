@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm Chatta Teja  
 
-<!--
-**chattateja222g1a3309-ui/chattateja222g1a3309-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Final-year B.Tech CSE (AI & ML) student at Anantha Lakshmi Institute of Technology and Sciences.  
+💡 Passionate about Artificial Intelligence, Machine Learning, and building AI-driven startups.  
+🎯 Goal: To become an AI Scientist and entrepreneur.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills  
+- **Programming:** Python, C++, Java  
+- **AI/ML:** Machine Learning, Deep Learning, NLP, Computer Vision  
+- **Other:** Data Structures, Algorithms, System Design  
+
+---
+
+## 📚 Education  
+- B.Tech in CSE (AI & ML), Final Year – JNTUA (2021–2025)  
+
+---
+
+## 🌐 Connect with Me  
+- [LinkedIn](https://www.linkedin.com/in/teja-chattaai-300171311)  
+- [Email](mailto:chattateja222g1a3309@gmail.com)  
+- [GitHub](https://github.com/chattateja222g1a3309-ui)  
+
+---
+✨ *“Never give up – always learning, always building.”*
